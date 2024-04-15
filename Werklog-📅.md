@@ -41,7 +41,7 @@ Hierbij moeten we een performance test doen op verschillende pagina's vanuit je 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
-- **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's [Bekijk alle informatie hier](https://github.com/driezie/break-the-web/wiki)
+- [x] **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's [Bekijk alle informatie hier](https://github.com/driezie/break-the-web/wiki)
 
 
 
