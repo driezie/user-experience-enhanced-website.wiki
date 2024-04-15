@@ -1,0 +1,25 @@
+Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb ik heb gemaakt.
+
+### Quick navigate
+
+- [Dag 1 | Sprint 10](4)
+
+# Logs
+
+## Dag 1 | Sprint 10
+> Geen commits op deze dag
+
+Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les gehad over hoe je een website kan verrijken en met _usability_ te verbeteren voor de website. De focus van deze sprint ligt op performance en client-side scripting
+
+Ik ben begonnen met de sprint planning. Hierbij probeer ik de documentatie top te maken zodat dit er goed en duidelijk uitziet. 
+
+Ik heb gekozen om mijn heart functionaliteit die ik in de eerdere sprints heb gemaakt om deze te verbetere. Hierbij wil ik een javascript functie erin toevoegen zodat de pagina niet refreshed als je op de like knop drukt, hierbij kan het zijn (ik weet nog niet zeker) om een loading icon erbij toe te voegen zodat je kunt zien dat de functionaliteit aan het laden is. Eigenlijk wil ik ervoor zorgen dat je het meteen ziet dat het is geladen maar ik weet nog niet precies hoe ik dit wil laten werken. Ook wil ik laten voor zorgen dat mijn error en succes state een bericht krijgt op desktop maar ook op mobiel dat het succesvol is toegevoegd aan je gelikete playlists.
+
+Ik wil ook mijn hele ontwerp verbeteren omdat ik voor mijn feedback van mijn midterm de feedback heb gekegen dat mijn responsibility niet goed was en deze wil ik verbeteren.
+
+### wat heb je allemaal gedaan vandaag?
+- [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
+- [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
+
+
+
