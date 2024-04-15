@@ -25,11 +25,23 @@ Ik heb gekozen om mijn heart functionaliteit die ik in de eerdere sprints heb ge
 
 Ik wil ook mijn hele ontwerp verbeteren omdat ik voor mijn feedback van mijn midterm de feedback heb gekegen dat mijn responsibility niet goed was en deze wil ik verbeteren.
 
+
+## Core web vitals
 Nadat we deze sprint planning hebben gehad krijgen we les over de deeltaak van Core web vitals. Met deze deeltaak gaan we websites testen of de websites nog wel iets kunnen als javascript uit staat of als je slechte internet hebt.
+
+Hij verteld dat als je een snelle website hebt op alle devices dat het een goed effect kan hebben op de omzet met het "bedrijf". Web forpance verteld hoe snel een pagina laad en renderd ein een web browser. Dit is maar 1 voorbeeld maar er zijn nog veel meer.
+
+Hij verteld over de verschillende core web vitals zoals LCP, INP, CLS. Hierin wordt verteld wat dit is en wat dit met je website doet. Dit zit allemaal in je Lighthouse waar we al eerder gebruik van maken.
+
+Door middel van PageSpeedInsights krijg je veel meer informatie hoe de website je data renderd en hoe je performance is. Als je hier slecht bij haalt zorgt dit ervoor dat de pagina minder wordt aangeraden door google zelf.
+
+Vrijdag bespreken
+Hierbij moeten we een performance test doen op verschillende pagina's vanuit je directe omgeving.
 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
+- [ ]
 
 
 
