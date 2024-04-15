@@ -25,6 +25,8 @@ Ik heb gekozen om mijn heart functionaliteit die ik in de eerdere sprints heb ge
 
 Ik wil ook mijn hele ontwerp verbeteren omdat ik voor mijn feedback van mijn midterm de feedback heb gekegen dat mijn responsibility niet goed was en deze wil ik verbeteren.
 
+Nadat we deze sprint planning hebben gehad krijgen we les over de deeltaak van Core web vitals. Met deze deeltaak gaan we websites testen of de websites nog wel iets kunnen als javascript uit staat of als je slechte internet hebt.
+
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
