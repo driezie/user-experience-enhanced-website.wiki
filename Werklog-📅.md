@@ -17,6 +17,7 @@ Deze pagina's heb ik allemaal bijgewerkt:
 - [2. Ontwerpen ✏️](https://github.com/driezie/user-experience-enhanced-website/wiki/2.-Ontwerpen-%E2%9C%8F%EF%B8%8F)
 - [3. Bouwen 🛠️](https://github.com/driezie/user-experience-enhanced-website/wiki/3.-Bouwen-%F0%9F%9B%A0%EF%B8%8F)
 - [4. Testen 🧪](https://github.com/driezie/user-experience-enhanced-website/wiki/4.-Testen-%F0%9F%A7%AA)
+- [5. Integreren 📈](https://github.com/driezie/user-experience-enhanced-website/wiki/5.-Integreren-%F0%9F%93%88)
 
 Ik heb gekozen om mijn heart functionaliteit die ik in de eerdere sprints heb gemaakt om deze te verbetere. Hierbij wil ik een javascript functie erin toevoegen zodat de pagina niet refreshed als je op de like knop drukt, hierbij kan het zijn (ik weet nog niet zeker) om een loading icon erbij toe te voegen zodat je kunt zien dat de functionaliteit aan het laden is. Eigenlijk wil ik ervoor zorgen dat je het meteen ziet dat het is geladen maar ik weet nog niet precies hoe ik dit wil laten werken. Ook wil ik laten voor zorgen dat mijn error en succes state een bericht krijgt op desktop maar ook op mobiel dat het succesvol is toegevoegd aan je gelikete playlists.
 
