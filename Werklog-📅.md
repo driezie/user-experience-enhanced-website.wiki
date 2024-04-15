@@ -4,7 +4,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 - [Dag 1 | Sprint 10](#dag-1--sprint-10)
 
-# Logs
+# WerkLogs
 
 ## Dag 1 | Sprint 10
 > Geen commits op deze dag
@@ -41,7 +41,7 @@ Hierbij moeten we een performance test doen op verschillende pagina's vanuit je 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
-- [ ]
+- **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's
 
 
 
