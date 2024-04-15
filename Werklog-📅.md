@@ -36,12 +36,12 @@ Hij verteld over de verschillende core web vitals zoals LCP, INP, CLS. Hierin wo
 Door middel van PageSpeedInsights krijg je veel meer informatie hoe de website je data renderd en hoe je performance is. Als je hier slecht bij haalt zorgt dit ervoor dat de pagina minder wordt aangeraden door google zelf.
 
 Vrijdag bespreken
-Hierbij moeten we een performance test doen op verschillende pagina's vanuit je directe omgeving.
+Hierbij moeten we een performance test doen op verschillende pagina's vanuit je directe omgeving. Ik heb alle resultaten op mijn wiki beschreven in de repo van [break-the-web](https://github.com/driezie/break-the-web/wiki)
 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
-- **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's
+- **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's [Bekijk alle informatie hier](https://github.com/driezie/break-the-web/wiki)
 
 
 
