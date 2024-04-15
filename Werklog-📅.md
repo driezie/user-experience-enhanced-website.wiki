@@ -36,12 +36,18 @@ Hij verteld over de verschillende core web vitals zoals LCP, INP, CLS. Hierin wo
 Door middel van PageSpeedInsights krijg je veel meer informatie hoe de website je data renderd en hoe je performance is. Als je hier slecht bij haalt zorgt dit ervoor dat de pagina minder wordt aangeraden door google zelf.
 
 Vrijdag bespreken
-Hierbij moeten we een performance test doen op verschillende pagina's vanuit je directe omgeving. Ik heb alle resultaten op mijn wiki beschreven in de repo van [break-the-web](https://github.com/driezie/break-the-web/wiki)
+Hierbij moeten we een performance test doen op verschillende pagina's vanuit je directe omgeving. Ik heb alle resultaten op mijn wiki beschreven in de repo van [break-the-web](https://github.com/driezie/break-the-web/wiki/Performance-testen). Op deze dag heb ik er 3 gemaakt dit zijn:
+
+- [Performance test & Internet snelheid](https://github.com/driezie/break-the-web/wiki/Performance-testen#performance-test--internet-snelheid)
+- - [Desktop Performance](https://github.com/driezie/break-the-web/wiki/Performance-testen#desktop-performance)
+- - [Mobiel Performance](https://github.com/driezie/break-the-web/wiki/Performance-testen#mobiel-performance)
+- [Afbeeldingen](https://github.com/driezie/break-the-web/wiki/Performance-testen#afbeeldingen)
+- [Kleur & Kleurenblind](https://github.com/driezie/break-the-web/wiki/Performance-testen#kleur--kleurenblindsheid)
 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
-- [x] **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's [Bekijk alle informatie hier](https://github.com/driezie/break-the-web/wiki)
+- [x] **[DOC]** Wiki gestart voor het testen van de performance testen op verschillende pagina's [Bekijk alle informatie hier](https://github.com/driezie/break-the-web/wiki/Performance-testen)
 
 
 
