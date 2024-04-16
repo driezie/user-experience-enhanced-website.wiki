@@ -3,10 +3,13 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 ### Quick navigate
 
 - [Dag 1 | Sprint 10](#dag-1--sprint-10)
+- [Dag 2 | Sprint 10](#dag-1--sprint-10)
+
 
 # WerkLogs
 
 ## Dag 1 | Sprint 10
+
 > Geen commits op deze dag
 
 Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les gehad over hoe je een website kan verrijken en met _usability_ te verbeteren voor de website. De focus van deze sprint ligt op performance en client-side scripting
@@ -48,6 +51,28 @@ Hierbij moeten we een performance test doen op verschillende pagina's vanuit je 
 - [x] **[DOC]** Instructies gelezen vanuit [docs/instructions.md](https://github.com/driezie/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md)
 - [x] **[DOC]** Wiki start geschreven vanuit de feedback die ik heb gekregen in mijn semester en oudere repo's
 - [x] **[DOC]** Wiki gestart voor het testen van de break-the-web op de website van TweeVV [Bekijk alle informatie hier](https://github.com/driezie/break-the-web/wiki/Performance-testen)
+
+## Dag 2 | Sprint 10
+
+Vandaag heb ik thuis gewerkt. Ik ben hierbij begonnen met het nieuwe ontwerp herbouwen die ik in mijn vorige sprints heb gemaakt. Hierbij heb ik eigenlijk mijn hele styling opnieuw gemaakt en nieuwe css verbeterd. Nu heb ik al een heel goed nieuw ontwerp geprogrameerd.
+
+Met dit ontwerp heb ik verschillende fixes toegevoegd aan de website. Nu kan je duidelijk zien wat je wel en niet geliked hebt. Deze krijgen een rood hartje en de andere een leeg hartje. Hierdoor kan je door de playlist ontwerp verschillende playlists zien. 
+
+Wat ik nog niet heb gedaan is dat als je een filled of niet filled hartje hetzelfde functie gebeurd, namenlijk dat het hartje wordt toegevoegd maar ik moet nog een functie maken die er voor zorgt dat de gelikte playlist weg gaat.
+
+Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les gehad over hoe je een website kan verrijken en met _usability_ te verbeteren voor de website. De focus van deze sprint ligt op performance en client-side scripting
+
+### wat heb je allemaal gedaan vandaag?
+- [x] **[CODE]** Complete nieuwe CSS styling toegevoegd om beter verschil tussen css stylings te geven (verminderen van code)
+- [x] **[CODE]** Gestart met het opnieuw bouwen van de homepage (index.ejs) van de website
+- [x] **[CODE]** Fix op de hart iconen die nu volledig rood wordt als het geliked is.
+- [x] **[DOC]** Mijn werklog veschreven van vandaag
+
+
+
+
+
+
 
 
 
