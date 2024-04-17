@@ -64,8 +64,8 @@ Met dit ontwerp heb ik verschillende fixes toegevoegd aan de website. Nu kan je 
     <img src="/svg/heart.svg" alt="heart icon">
 <% } %>
 ```
+[Link naar code](https://github.com/driezie/user-experience-enhanced-website/blob/3c588b9c9fb99bdbc6e81aeac7dbfb7cc1dd7e77/views/components/playlist-card.ejs#L27-L33)
 
-https://github.com/driezie/user-experience-enhanced-website/blob/3c588b9c9fb99bdbc6e81aeac7dbfb7cc1dd7e77/views/components/playlist-card.ejs#L27-L33
 
 Nu heb ik ook toegevoegd dat als er geen items in de playlist staan dat de gehele lijst van "Liked playlists" weg gaat. Hier kan je het voorbeeld zien door middel van 
 ```js
@@ -74,7 +74,7 @@ Nu heb ik ook toegevoegd dat als er geen items in de playlist staan dat de gehel
 <% } %>
 ```
 
-https://github.com/driezie/user-experience-enhanced-website/blob/3c588b9c9fb99bdbc6e81aeac7dbfb7cc1dd7e77/views/index2.ejs#L101-L108C17
+[Link naar code](https://github.com/driezie/user-experience-enhanced-website/blob/3c588b9c9fb99bdbc6e81aeac7dbfb7cc1dd7e77/views/index2.ejs#L101-L108C17)
 
 Wat ik nog niet heb gedaan is dat als je een filled of niet filled hartje hetzelfde functie gebeurd, namenlijk dat het hartje wordt toegevoegd maar ik moet nog een functie maken die er voor zorgt dat de gelikte playlist weg gaat.
 
@@ -86,12 +86,6 @@ Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les 
 - [x] **[CODE]** Playlist wordt automatisch toegevoegd als er 1 of meer playlists zijn toegevoegd.
 - [x] **[CODE]** Fix op de hart iconen die nu volledig rood wordt als het geliked is.
 - [x] **[DOC]** Mijn werklog geschreven van vandaag
-
-
-
-
-
-
 
 
 
