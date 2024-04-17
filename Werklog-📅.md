@@ -3,7 +3,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 ### Quick navigate
 
 - [Dag 1 | Sprint 10](#dag-1--sprint-10)
-- [Dag 2 | Sprint 10](#dag-1--sprint-10)
+- [Dag 2 | Sprint 10](#dag-2--sprint-10)
 
 
 # WerkLogs
