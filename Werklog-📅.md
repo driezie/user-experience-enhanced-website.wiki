@@ -104,6 +104,8 @@ Dit is mijn nieuwe en geupdated code voor mijn html:
 <img class="logo" src="link-naar-url/<%= item.image.id %>" alt="<%= item.title %>" height="<%= item.image.height %>" width="<%= item.image.width %>">
 ```
 
+Bron naar Teams: [teams.microsoft.com/l/message/36acc199cef449a0b9afff689a00e716](https://teams.microsoft.com/l/message/19:36acc199cef449a0b9afff689a00e716@thread.tacv2/1713344112171?tenantId=0907bb1e-21fc-476f-8843-02d09ceb59a7&groupId=573223a6-e18f-4082-95b3-37dfd152c8a2&parentMessageId=1713344112171&teamName=FDND%202324&channelName=Sprint%2010%20-%20User%20Experience&createdTime=1713344112171&allowXTenantAccess=false)
+
 Ook heb ik verschillende aanpassingen gemaakt om client side een like button te laten werken
 
 
