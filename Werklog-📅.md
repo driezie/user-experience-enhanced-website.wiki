@@ -58,6 +58,8 @@ Vandaag heb ik thuis gewerkt. Ik ben hierbij begonnen met het nieuwe ontwerp her
 
 Met dit ontwerp heb ik verschillende fixes toegevoegd aan de website. Nu kan je duidelijk zien wat je wel en niet geliked hebt. Deze krijgen een rood hartje en de andere een leeg hartje. Hierdoor kan je door de playlist ontwerp verschillende playlists zien. 
 
+Nu heb ik ook toegevoegd dat als er geen items in de playlist staan dat de gehele lijst van "Liked playlists" weg gaan.
+
 Wat ik nog niet heb gedaan is dat als je een filled of niet filled hartje hetzelfde functie gebeurd, namenlijk dat het hartje wordt toegevoegd maar ik moet nog een functie maken die er voor zorgt dat de gelikte playlist weg gaat.
 
 Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les gehad over hoe je een website kan verrijken en met _usability_ te verbeteren voor de website. De focus van deze sprint ligt op performance en client-side scripting
@@ -65,8 +67,9 @@ Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les 
 ### wat heb je allemaal gedaan vandaag?
 - [x] **[CODE]** Complete nieuwe CSS styling toegevoegd om beter verschil tussen css stylings te geven (verminderen van code)
 - [x] **[CODE]** Gestart met het opnieuw bouwen van de homepage (index.ejs) van de website
+- [x] **[CODE]** Playlist wordt automatisch toegevoegd als er 1 of meer playlists zijn toegevoegd.
 - [x] **[CODE]** Fix op de hart iconen die nu volledig rood wordt als het geliked is.
-- [x] **[DOC]** Mijn werklog veschreven van vandaag
+- [x] **[DOC]** Mijn werklog geschreven van vandaag
 
 
 
