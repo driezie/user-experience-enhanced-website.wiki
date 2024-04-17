@@ -56,9 +56,25 @@ Hierbij moeten we een performance test doen op verschillende pagina's vanuit je 
 
 Vandaag heb ik thuis gewerkt. Ik ben hierbij begonnen met het nieuwe ontwerp herbouwen die ik in mijn vorige sprints heb gemaakt. Hierbij heb ik eigenlijk mijn hele styling opnieuw gemaakt en nieuwe css verbeterd. Nu heb ik al een heel goed nieuw ontwerp geprogrameerd.
 
-Met dit ontwerp heb ik verschillende fixes toegevoegd aan de website. Nu kan je duidelijk zien wat je wel en niet geliked hebt. Deze krijgen een rood hartje en de andere een leeg hartje. Hierdoor kan je door de playlist ontwerp verschillende playlists zien. 
+Met dit ontwerp heb ik verschillende fixes toegevoegd aan de website. Nu kan je duidelijk zien wat je wel en niet geliked hebt. Deze krijgen een rood hartje en de andere een leeg hartje. Hierdoor kan je door de playlist ontwerp verschillende playlists zien. In dit voorbeeld zie je hoe ik dit heb gedaan:
+```js
+<% if (item.liked == true) { %>
+    <img src="/svg/heart-filled.svg" alt="heart icon">
+<% } else { %>
+    <img src="/svg/heart.svg" alt="heart icon">
+<% } %>
+```
 
-Nu heb ik ook toegevoegd dat als er geen items in de playlist staan dat de gehele lijst van "Liked playlists" weg gaan.
+https://github.com/driezie/user-experience-enhanced-website/blob/3c588b9c9fb99bdbc6e81aeac7dbfb7cc1dd7e77/views/components/playlist-card.ejs#L27-L33
+
+Nu heb ik ook toegevoegd dat als er geen items in de playlist staan dat de gehele lijst van "Liked playlists" weg gaat. Hier kan je het voorbeeld zien door middel van 
+```js
+<% if (liked.length > 0) { %>
+   // Hier staat de lijst met de gelikte playlists
+<% } %>
+```
+
+https://github.com/driezie/user-experience-enhanced-website/blob/3c588b9c9fb99bdbc6e81aeac7dbfb7cc1dd7e77/views/index2.ejs#L101-L108C17
 
 Wat ik nog niet heb gedaan is dat als je een filled of niet filled hartje hetzelfde functie gebeurd, namenlijk dat het hartje wordt toegevoegd maar ik moet nog een functie maken die er voor zorgt dat de gelikte playlist weg gaat.
 
