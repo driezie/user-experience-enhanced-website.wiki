@@ -87,5 +87,29 @@ Vandaag hebben we een workshop gehad over _User Experience_. Hierbij hebben les 
 - [x] **[CODE]** Fix op de hart iconen die nu volledig rood wordt als het geliked is.
 - [x] **[DOC]** Mijn werklog geschreven van vandaag
 
+## Dag 3 | Sprint 10
+
+Vandaag hebben we met de powerpoint van krijn geleerd om een layout shift te voorkomen, hierbij gaf hij een hele goeie voorbeeld voor fotos dat je hier in de html een height en width kon meegeven. De api van Directus zorgt ervoor dat je met de fields een `image.width` en `image.height` kan meegeven. Door dit te gebruiken moet ik ook de `image` veranderen naar `image.id` zodat het alleen de id ophaald. Dit kan ik doen door middel van:
+```js
+/tm_playlist?fields=image.id,image.height,image.width
+```
+
+Dit is mijn oude html
+```ejs
+<img class="logo" src="link-naar-url/<%= item.image.id %>" alt="<%= item.title %>">
+```
+
+Dit is mijn nieuwe en geupdated code voor mijn html:
+```ejs
+<img class="logo" src="link-naar-url/<%= item.image.id %>" alt="<%= item.title %>" height="<%= item.image.height %>" width="<%= item.image.width %>">
+```
+
+Ook heb ik verschillende aanpassingen gemaakt om client side een like button te laten werken
+
+
+
+Voor het laatst heb ik ook een update gedaan aan mijn responsiveheid van mijn website. Ik kon niet scrollen op mobiel en de scrollbar in de content van de playlist lijst zat vast. Deze heb ik verstopt door de value `auto` eraan te geven
+
+
 
 
