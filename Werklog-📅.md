@@ -158,7 +158,7 @@ Daarna hadden we weer een presentatie en moesten we iedereen feedback geven door
 
 Ik heb toen ook deze issues van hem gekregen
 - [Generieke CSS bovenaan en specifieke daaronder](https://github.com/driezie/user-experience-enhanced-website/issues/4)
-- [Minder gebruik maken van DIV elementen](https://github.com/driezie/user-experience-enhanced-website/issues/3>
+- [Minder gebruik maken van DIV elementen](https://github.com/driezie/user-experience-enhanced-website/issues/3)
 - [Meer comments in de Node/Express code](https://github.com/driezie/user-experience-enhanced-website/issues/2)
 
 ***
