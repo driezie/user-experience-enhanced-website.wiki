@@ -13,7 +13,13 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 - [Dag 9 | Sprint 10](#dag-9--sprint-10)
 - [Dag 10 | Sprint 10](#dag-10--sprint-10)
 - [Dag 11 | Sprint 10](#dag-11--sprint-10)
-
+- [Dag 12 | Sprint 10](#dag-12--sprint-10)
+- [Dag 13 | Sprint 10](#dag-13--sprint-10)
+- [Dag 14 | Sprint 10](#dag-14--sprint-10)
+- [Dag 15 | Sprint 10](#dag-15--sprint-10)
+- [Dag 16 | Sprint 10](#dag-16--sprint-10)
+- [Dag 17 | Sprint 10](#dag-17--sprint-10)
+- [Dag 18 | Sprint 10](#dag-18--sprint-10)
 
 # WerkLogs
 
