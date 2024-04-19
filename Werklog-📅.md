@@ -126,15 +126,24 @@ Ook heb ik verschillende aanpassingen gemaakt om client side een like button te 
 
 Voor het laatst heb ik ook een update gedaan aan mijn responsiveheid van mijn website. Ik kon niet scrollen op mobiel en de scrollbar in de content van de playlist lijst zat vast. Deze heb ik verstopt door de value `auto` eraan te geven
 
+### wat heb je allemaal gedaan vandaag?
+- [x] **[FIX]** Layout shift gefixed op fotos
+- [x] **[FIX CSS]** Responsive fix css
+
 
 ## Dag 4 | Sprint 10
 Vandaag heb ik een betere look gekeken naar de back-end van mijn code. Technisch gezien werkt alles maar het is niet geoptimaliseerd, ziet er niet uit, geeft slechte comments en is gewoon heel onduidelijk. Ik ben deze dag flink bezig geweest met het optimaliseren van de code (zie commit ). Ik ben hier nog niet mee klaar maar ik wil hier morgen nog verbeteringen aan maken zodat alles werkt.
 
 Ik heb het hele bestand met de slugs verwijderd omdat ik dit gewoon in mijn js bestand wil hebben en ik heb gekozen voor id's en geen slugs meer omdat ik dat een stuk overduidelijker vind. Deze moet ik dus ook in mijn card zelf aanpassen.
 
+### Wat heb je allemaal gedaan vandaag?
+- [x] **[BACK-END]** Bezig geweest met een hele nieuwe change/update/fix voor de back-end hoe de website wordt geladen door midden van like buttons en liked playlists
+
 ## Dag 5 | Sprint 10
 
 Voor dat we les hebben gehad heb ik alles nog geforkt van mijn github, alleen kwam ik erachter dat ik nog wat dingen gad geprogrameerd op mijn computer. Dit heb ik zo goed mogelijk in mijn code gefixed.
+
+Ik heb ook meteen mijn wiki verbeterd door mijn figma ontwerpen daarop te zetten. Ook heb ik al een deel van mijn code laten zien in het bouwen.
 
 Vandaag hebben we een code/design review gehad. 
 
