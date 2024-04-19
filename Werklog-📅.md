@@ -147,5 +147,45 @@ Ik heb ook meteen mijn wiki verbeterd door mijn figma ontwerpen daarop te zetten
 
 Vandaag hebben we een code/design review gehad. 
 
-Feedback van mijn project:
+Eerst hadden we een presentatie moeten geven over wat onze de problemen op de website waren op de websites die we al hadden gedaan, daarbij haalde justus alle informatie uit en heeft dat beschreven bij onze bewijslast.
+
+Daarna hadden we weer een presentatie en moesten we iedereen feedback geven door middel van issues over nodejs en rooting, daarna over je HTML en daarna je CSS. Hierover hebben we het issue formaat moeten gebruiken. Ik heb vervolgens deze gemaakt:
+
+
+- [Code review - CSS](https://github.com/Mossati/user-experience-enhanced-website/issues/3)
+- [Code review - HTML (ejs)](https://github.com/Mossati/user-experience-enhanced-website/issues/2)
+- [Code review - Node & Express (server.js)](https://github.com/Mossati/user-experience-enhanced-website/issues/1)
+
+Ik heb toen ook deze issues van hem gekregen
+- [Generieke CSS bovenaan en specifieke daaronder](https://github.com/driezie/user-experience-enhanced-website/issues/4)
+- [Minder gebruik maken van DIV elementen](https://github.com/driezie/user-experience-enhanced-website/issues/3>
+- [Meer comments in de Node/Express code](https://github.com/driezie/user-experience-enhanced-website/issues/2)
+
+***
+Daarna heb ik de portflow feedback gegeven aan hem over het "ontwerp" fase. Dit was:
+
+> S10: 2.4.2 Schetsen & Analyse
+
+**Zijn er kaders getrokken voor de schermen?**
+- Ja, dit ziet er allemaal goed uit. Je ziet duidelijk een verschil tussen de telefoon en desktop alleen mis ik nog daartussen, heb je ook een tablet versie?
+
+**Zien de schetsen er goed uit?**
+- Ja, je hebt een goeie figma ontwerp gemaakt. Hierbij zie ik duidelijk wat voor functie wat heeft en alles staat goed beschreven. Je hebt voor deze sprint gekozen voor een Figma ontwerp, dit is best goed zodat alles er strakjes eruit ziet.
+
+**Zijn de schetsen rechtop?**
+- Ja, spreekt voor zich maar ja.
+
+**Maak je gebruik van kleuren voor verschillende onderdelen?**
+- Ja je maakt hier duidelijk verschil van wat je ziet als bijvoorbeeld de persoon niet ingeladen wordt en laat duidelijk zien dat de blauwe knoppen belangrijker zijn dan de grijze knoppen.
+
+**Zijn de teksten leesbaar?**
+- Ja, alleen kunnen belangrijke dingen zoals de prijs wel ietjes groter. Deze informatie is belangrijker dan de beschrijving of andere dingen. Probeer hier dus de font te vergroten.
+
+**Is hier een duidelijke hiërarchie toegepast?**
+- Ja. Dit ziet er voor de rest goed uit. Je hebt verschillende hiërarchieën toegepast.
+
+**Zijn er geschetste afbeeldingen in plaats van kruizen**
+- Ja, je hebt hier mooi gebruik gemaakt van echte voorbeelden. Bij de personen alleen kon je wel een voorbeeld gebruiken want ik weet niet zo snel wat de circel is bij de "naam" (bovenaan bij telefoon en links bij desktop)
+
+***
 
