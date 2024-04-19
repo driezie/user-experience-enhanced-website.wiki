@@ -133,6 +133,9 @@ Vandaag heb ik een betere look gekeken naar de back-end van mijn code. Technisch
 Ik heb het hele bestand met de slugs verwijderd omdat ik dit gewoon in mijn js bestand wil hebben en ik heb gekozen voor id's en geen slugs meer omdat ik dat een stuk overduidelijker vind. Deze moet ik dus ook in mijn card zelf aanpassen.
 
 ## Dag 5 | Sprint 10
+
+Voor dat we les hebben gehad heb ik alles nog geforkt van mijn github, alleen kwam ik erachter dat ik nog wat dingen gad geprogrameerd op mijn computer. Dit heb ik zo goed mogelijk in mijn code gefixed.
+
 Vandaag hebben we een code/design review gehad. 
 
 Feedback van mijn project:
