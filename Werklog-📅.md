@@ -4,6 +4,15 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 - [Dag 1 | Sprint 10](#dag-1--sprint-10)
 - [Dag 2 | Sprint 10](#dag-2--sprint-10)
+- [Dag 3 | Sprint 10](#dag-3--sprint-10)
+- [Dag 4 | Sprint 10](#dag-4--sprint-10)
+- [Dag 5 | Sprint 10](#dag-5--sprint-10)
+- [Dag 6 | Sprint 10](#dag-6--sprint-10)
+- [Dag 7 | Sprint 10](#dag-7--sprint-10)
+- [Dag 8 | Sprint 10](#dag-8--sprint-10)
+- [Dag 9 | Sprint 10](#dag-9--sprint-10)
+- [Dag 10 | Sprint 10](#dag-10--sprint-10)
+- [Dag 11 | Sprint 10](#dag-11--sprint-10)
 
 
 # WerkLogs
@@ -109,9 +118,16 @@ Bron naar Teams: [teams.microsoft.com/l/message/36acc199cef449a0b9afff689a00e716
 Ook heb ik verschillende aanpassingen gemaakt om client side een like button te laten werken
 
 
-
 Voor het laatst heb ik ook een update gedaan aan mijn responsiveheid van mijn website. Ik kon niet scrollen op mobiel en de scrollbar in de content van de playlist lijst zat vast. Deze heb ik verstopt door de value `auto` eraan te geven
 
 
+## Dag 4 | Sprint 10
+Vandaag heb ik een betere look gekeken naar de back-end van mijn code. Technisch gezien werkt alles maar het is niet geoptimaliseerd, ziet er niet uit, geeft slechte comments en is gewoon heel onduidelijk. Ik ben deze dag flink bezig geweest met het optimaliseren van de code (zie commit ). Ik ben hier nog niet mee klaar maar ik wil hier morgen nog verbeteringen aan maken zodat alles werkt.
 
+Ik heb het hele bestand met de slugs verwijderd omdat ik dit gewoon in mijn js bestand wil hebben en ik heb gekozen voor id's en geen slugs meer omdat ik dat een stuk overduidelijker vind. Deze moet ik dus ook in mijn card zelf aanpassen.
+
+## Dag 5 | Sprint 10
+Vandaag hebben we een code/design review gehad. 
+
+Feedback van mijn project:
 
