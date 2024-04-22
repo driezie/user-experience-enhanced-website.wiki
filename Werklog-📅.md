@@ -240,7 +240,20 @@ Justus had ook gemeld om mijn feedback punten die ik bij checkpoint _2.1.3 Break
 
 Ik wil de laatste paar weken mijn volledige focus zetten om dit te verbeteren. Ik heb bij sommige punten al dat ik dit al doe maar ik wil zo veel mogelijk punten kunnen halen om een goeie website te kunnen laten presenteren.
 
+Met programeren heb ik mijn hele back-end opnieuw zitten maken en je kan door door het resetten van je node server de data ook resetten. Ik heb ook nu een nieuwe functie gemaakt die er voor zorgt dat de data ook tijdelijk opgeslagen wordt en niet via een apparte .json bestand:
 
+```js
+
+// Bekijkt of het item al geliked is
+if (favourites.includes(itemId)) {
+    // Verwijderd item uit liked items
+    favourites = favourites.filter(item => item !== itemId);
+} else {
+    // Voegt item toe aan liked items
+    favourites.push(itemId);
+}
+
+```
 
 
 
