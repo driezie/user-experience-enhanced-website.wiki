@@ -189,3 +189,63 @@ Daarna heb ik de portflow feedback gegeven aan hem over het "ontwerp" fase. Dit 
 
 ***
 
+## Dag 6 | Sprint 10
+
+Vandaag hebben we les gekregen over hoe we goed gebruik kunnen maken van loading animations/states en hoe je dit goed in je project kan maken.
+
+
+Ik heb eerst gekeken naar wat er zou gebeuren als de pagina lanzaam inlaade. Ik had nogsteeds last van layout shifts. Dit kwam omdat als er geen foto is is er geen height en width gegeven aan de image. Deze ga ik bewerken zodat deze altijd de height krijgt die hij nodig heeft:
+
+// code met die height code
+
+
+Ook heb ik er voor zorgt dat mijn Vercel waarmee ik mijn applicatie bouw weg is zodat ik geen rare errors krijg. Door Vercel resette de server de hele tijd als je de pagina opnieuw opened. Dit is nu gefixed zodat ik de "liked playlists" kan maken en zorgen dat je dit op kan slaan. Door deze actie moet ik wel helaas een nieuwe manier vinden hoe ik mijn websites kan deployen door midden van `node`.
+
+Ik heb voor de rest alle codes compleet opnieuw beschreven en allemaal comments geplaatst bij alle belangrijke punten.
+
+Ook had ik nog even de Portflow aangevuld van wat Berat mij had verteld.
+
+Justus had ook gemeld om mijn feedback punten die ik bij checkpoint _2.1.3 Breaking the web S10_ toe te passen aan mijn bestaande project. Hier is wat hij had geschreven:
+
+***
+
+**2.1.3 Breaking the web S10:** Schokkend om te zien hoe slecht veel sites die jullie onderzochten, dit zijn websites die in het wild te vinden zijn. Jij, als frontender, draagt de verantwoording om het web beter te maken. Daarom besteed je bij jouw aankomende leertaak aandacht aan de volgende zaken:
+
+**HTML**
+- Geef foto’s altijd een alt attribuut
+- Geef afbeeldingen een hoogte
+- Gebruik src/sizeset om images responsive aan te bieden
+- Gebruik moderne bestandsformaten voor images (webp/avif)
+- Gebruik duidelijke namen voor links
+- Zorg voor een goede tabvolgorde en toegankelijke componenten
+- Geef componenten labels zodat je met een screenreader weet waar je bent
+- Gebruik een skip-to-content link om je navigatie over te slaan
+
+**CSS**
+- Zorg voor focus-states zodat je al tab-end weet waar je bent
+- Gebruik een fall-back chain met een generic font op het einde
+- Check responsiviteit, zorg er voor dat break-points logisch werken
+- Geef afbeeldingen standaard een achtergrondkleur om witruimte te voorkomen
+- Geef visuele feedback over de actieve link in het menu (zonder .js)
+
+**JS**
+- Zorg dat de site zonder javascript ook werkt
+- Gebruik een modal ipv. een popup met javascript
+- Zorg dat video elementen ook zonder javascript werken
+- Zorg voor een goed contrast tussen tekst en achtergrond
+- Optimaliseer javascript (maak het niet te groot)
+- Gooi ongebruikte code weg
+- Zorg dat functionaliteit als filteren/zoeken ook werkt zonder javascript
+***
+
+Ik wil de laatste paar weken mijn volledige focus zetten om dit te verbeteren. Ik heb bij sommige punten al dat ik dit al doe maar ik wil zo veel mogelijk punten kunnen halen om een goeie website te kunnen laten presenteren.
+
+
+
+
+
+
+
+
+
+
